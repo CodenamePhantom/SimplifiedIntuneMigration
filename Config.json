@@ -1,0 +1,22 @@
+{
+    "TargetTenant": {
+        "TenantName": "<NAME>",
+        "ClientID": "<ID>",
+        "ClientSecret": "<SECRET>"
+    },
+    "SourceTenant": {
+        "TenantName": "<NAME>",
+        "ClientID": "<ID>",
+        "ClientSecret": "<SECRET>"
+    },
+    "LogFiles": {
+        "Start": "customMigrate",
+        "Post": "customPostMigrate",
+        "Profile": "customProfileMigrate"
+    },
+    "RegPath": "HKLM:\\SOFTWARE\\IntuneMigration",
+    "LocalPath": "C:\\ProgramData\\IntuneMigration",
+    "LogPath": "C:\\ProgramData\\Microsoft\\IntuneManagementExtension\\Logs",
+    "MigrationUser": "MigrationAdmin",
+    "MigrationPassword": "SuperSecretPass"
+}
